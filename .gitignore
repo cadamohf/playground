@@ -1,0 +1,24 @@
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+*service_account*.json
+*.pem
+*.key
+.gcloud/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated runtime artifacts
+poconos_2027/output/
+
+# macOS
+.DS_Store

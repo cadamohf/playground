@@ -1,0 +1,395 @@
+{
+  "trip_id": "poconos-winter-2027",
+  "title": "Three Families, One Roof: 2027 Poconos Winter Plan",
+  "dates": {
+    "check_in": "2027-12-16",
+    "check_out": "2027-12-21",
+    "nights": 5,
+    "days_of_week": "Thursday to Tuesday"
+  },
+  "location": {
+    "region": "Poconos, PA",
+    "corridor": [
+      "Mount Pocono",
+      "Long Pond",
+      "Tannersville"
+    ],
+    "lodging_target": "4-5 BR amenity-rich cabin/lodge ($450-$650/night, fireplace + game room)",
+    "house_selected": false,
+    "selected_house_name": null,
+    "selected_house_url": null,
+    "booking_milestone": {
+      "target_window": "Spring 2027",
+      "reminder_date": "2027-03-15",
+      "strategy": "Airbnb zero-upfront Reserve Now, Pay Later as 2027 holiday calendars open"
+    }
+  },
+  "party_summary": {
+    "total_guests": 14,
+    "adults": 6,
+    "children": 8,
+    "child_ages": "4 to 14 (4 boys, 4 girls)"
+  },
+  "budget": {
+    "currency": "USD",
+    "group_target_range": [
+      6000,
+      9000
+    ],
+    "estimated_group_midpoint": 7168,
+    "starter_deposit_per_family": 150,
+    "starter_deposit_total": 450,
+    "house_cost_status": "tbd_estimate"
+  },
+  "installment_schedule": [
+    {
+      "id": "q1_2027",
+      "label": "Q1 Installment",
+      "due_date": "2027-03-01"
+    },
+    {
+      "id": "q2_2027",
+      "label": "Q2 Installment",
+      "due_date": "2027-06-01"
+    },
+    {
+      "id": "q3_2027",
+      "label": "Q3 Installment",
+      "due_date": "2027-09-01"
+    },
+    {
+      "id": "q4_2027",
+      "label": "Final Installment",
+      "due_date": "2027-11-01"
+    }
+  ],
+  "cost_items": [
+    {
+      "item_id": "house_lodging",
+      "name": "Poconos Cabin / House Rental (House TBD \u2014 Placeholder Estimate)",
+      "category": "lodging",
+      "status": "tbd_estimate",
+      "split_method": "equal_per_family",
+      "total_cost": 3843.0,
+      "unit_cost": null,
+      "participating_families": [
+        "dambroise",
+        "adamoh_faniyan",
+        "gilbert_colon"
+      ],
+      "per_family_counts": null,
+      "notes": "House not decided yet (target $450-$650/night for 5 nights + taxes/fees). Update once booked and all family balances auto-recalculate."
+    },
+    {
+      "item_id": "shared_groceries_buffer",
+      "name": "Shared Cabin Dinners, Groceries & Trip Buffer (Estimate)",
+      "category": "shared_pool",
+      "status": "tbd_estimate",
+      "split_method": "per_person",
+      "total_cost": null,
+      "unit_cost": 197.5,
+      "participating_families": [
+        "dambroise",
+        "adamoh_faniyan",
+        "gilbert_colon"
+      ],
+      "per_family_counts": null,
+      "notes": "4 cabin dinners + group groceries/misc buffer split proportionally by family size (6 / 4 / 4)."
+    },
+    {
+      "item_id": "aquatopia_tickets",
+      "name": "Aquatopia Indoor Waterpark Tickets (Monday Discount)",
+      "category": "excursion",
+      "status": "approved",
+      "split_method": "per_person",
+      "total_cost": null,
+      "unit_cost": 40.0,
+      "participating_families": [
+        "dambroise",
+        "adamoh_faniyan",
+        "gilbert_colon"
+      ],
+      "per_family_counts": null,
+      "notes": "Monday Dec 20 group anchor ($40/person x 14 guests = $560). Saves up to $826 vs. weekend."
+    },
+    {
+      "item_id": "camelback_snow_tubing",
+      "name": "Camelback Snow Tubing Tickets (Optional)",
+      "category": "excursion",
+      "status": "pending_group_decision",
+      "split_method": "per_person",
+      "total_cost": null,
+      "unit_cost": 45.0,
+      "participating_families": [
+        "dambroise",
+        "adamoh_faniyan",
+        "gilbert_colon"
+      ],
+      "per_family_counts": null,
+      "notes": "Not included in totals until the group votes to approve. Approve anytime to auto-add to family balances."
+    },
+    {
+      "item_id": "camelback_ski_lift",
+      "name": "Camelback Early-Season Ski Lift Tickets (Optional)",
+      "category": "excursion",
+      "status": "pending_group_decision",
+      "split_method": "per_person",
+      "total_cost": null,
+      "unit_cost": 65.0,
+      "participating_families": [
+        "dambroise",
+        "adamoh_faniyan",
+        "gilbert_colon"
+      ],
+      "per_family_counts": null,
+      "notes": "Optional early-season skiing (~$58-$69/lift; kids 5 & under ski free). Not billed until group decides."
+    },
+    {
+      "item_id": "winery_flights",
+      "name": "Mountain View Vineyard Tasting Flights (Adults Only)",
+      "category": "excursion",
+      "status": "pending_group_decision",
+      "split_method": "per_family_counts",
+      "total_cost": null,
+      "unit_cost": 18.0,
+      "participating_families": [
+        "dambroise",
+        "adamoh_faniyan",
+        "gilbert_colon"
+      ],
+      "per_family_counts": {
+        "dambroise": 2,
+        "adamoh_faniyan": 2,
+        "gilbert_colon": 2
+      },
+      "notes": "Optional adult wine tasting flights (~$15-$20/flight). Not billed until group decides."
+    }
+  ],
+  "organizer_email": "cmorehowardu@gmail.com",
+  "all_participant_emails": [
+    "dambroise89@gmail.com",
+    "cmorehowardu@gmail.com",
+    "uthman.adamoh@gmail.com",
+    "eddy.gilbert.jr@gmail.com",
+    "Eecolon1128@gmail.com"
+  ],
+  "families": [
+    {
+      "family_id": "dambroise",
+      "name": "Dambroise Family",
+      "size": 6,
+      "emails": [
+        "dambroise89@gmail.com"
+      ],
+      "total_share": 2706.0,
+      "starter_deposit": 150.0,
+      "installments": [
+        {
+          "id": "q1_2027",
+          "label": "Q1 Installment",
+          "due_date": "2027-03-01",
+          "amount": 639.0
+        },
+        {
+          "id": "q2_2027",
+          "label": "Q2 Installment",
+          "due_date": "2027-06-01",
+          "amount": 639.0
+        },
+        {
+          "id": "q3_2027",
+          "label": "Q3 Installment",
+          "due_date": "2027-09-01",
+          "amount": 639.0
+        },
+        {
+          "id": "q4_2027",
+          "label": "Final Installment",
+          "due_date": "2027-11-01",
+          "amount": 639.0
+        }
+      ]
+    },
+    {
+      "family_id": "adamoh_faniyan",
+      "name": "Adamoh-Faniyan Family",
+      "size": 4,
+      "emails": [
+        "cmorehowardu@gmail.com",
+        "uthman.adamoh@gmail.com"
+      ],
+      "total_share": 2231.0,
+      "starter_deposit": 150.0,
+      "installments": [
+        {
+          "id": "q1_2027",
+          "label": "Q1 Installment",
+          "due_date": "2027-03-01",
+          "amount": 520.0
+        },
+        {
+          "id": "q2_2027",
+          "label": "Q2 Installment",
+          "due_date": "2027-06-01",
+          "amount": 520.0
+        },
+        {
+          "id": "q3_2027",
+          "label": "Q3 Installment",
+          "due_date": "2027-09-01",
+          "amount": 520.0
+        },
+        {
+          "id": "q4_2027",
+          "label": "Final Installment",
+          "due_date": "2027-11-01",
+          "amount": 521.0
+        }
+      ]
+    },
+    {
+      "family_id": "gilbert_colon",
+      "name": "Gilbert / Colon Family",
+      "size": 4,
+      "emails": [
+        "eddy.gilbert.jr@gmail.com",
+        "Eecolon1128@gmail.com"
+      ],
+      "total_share": 2231.0,
+      "starter_deposit": 150.0,
+      "installments": [
+        {
+          "id": "q1_2027",
+          "label": "Q1 Installment",
+          "due_date": "2027-03-01",
+          "amount": 520.0
+        },
+        {
+          "id": "q2_2027",
+          "label": "Q2 Installment",
+          "due_date": "2027-06-01",
+          "amount": 520.0
+        },
+        {
+          "id": "q3_2027",
+          "label": "Q3 Installment",
+          "due_date": "2027-09-01",
+          "amount": 520.0
+        },
+        {
+          "id": "q4_2027",
+          "label": "Final Installment",
+          "due_date": "2027-11-01",
+          "amount": 521.0
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "cabin_checkin",
+      "day_label": "Day 1 (Thu)",
+      "date": "2027-12-16",
+      "time_slot": "4:00 PM / Evening",
+      "title": "Check-in & Family Cabin Dinner #1",
+      "category": "lodging",
+      "status": "tbd",
+      "location": "Poconos Cabin (House TBD)",
+      "estimated_cost": "House TBD ($450-$650/night target)",
+      "notes": "4-5 BR cabin in Mount Pocono / Long Pond / Tannersville corridor. Plan 4 easy cabin dinners total."
+    },
+    {
+      "id": "casino_night_1",
+      "day_label": "Day 2 (Fri)",
+      "date": "2027-12-17",
+      "time_slot": "Evening",
+      "title": "Mount Airy Casino Resort \u2014 Two-Shift Parent Swap (Night 1)",
+      "category": "adults",
+      "status": "planned",
+      "location": "Mount Airy Casino Resort (~12 min)",
+      "estimated_cost": "$0 babysitting (free parent swap)",
+      "notes": "Strictly 21+ property-wide (including restaurants). Shift 1 parents head out while Shift 2 hosts kids at the cabin."
+    },
+    {
+      "id": "winery_saturday",
+      "day_label": "Day 3 (Sat)",
+      "date": "2027-12-18",
+      "time_slot": "Afternoon",
+      "title": "Mountain View Vineyard (Family-Friendly Afternoon)",
+      "category": "group",
+      "status": "optional",
+      "location": "Mountain View Vineyard (~15 min)",
+      "estimated_cost": "~$15-$20/flight (optional)",
+      "notes": "Fireplace, bistro, dedicated kids' play area. Alternatives: Sorrenti Family Estate ($16 flights + pizza), Blue Ridge Estate ($15 flights)."
+    },
+    {
+      "id": "casino_night_2",
+      "day_label": "Day 3 (Sat)",
+      "date": "2027-12-18",
+      "time_slot": "Evening",
+      "title": "Mount Airy Casino Resort \u2014 Two-Shift Parent Swap (Night 2)",
+      "category": "adults",
+      "status": "planned",
+      "location": "Mount Airy Casino Resort (~12 min)",
+      "estimated_cost": "$0 babysitting (free parent swap)",
+      "notes": "Second shift swap so all adults get a night out."
+    },
+    {
+      "id": "snow_tubing_ski_optional",
+      "day_label": "Day 4 (Sun)",
+      "date": "2027-12-19",
+      "time_slot": "Morning / Afternoon",
+      "title": "Camelback Snow Tubing & Optional Early-Season Skiing",
+      "category": "outdoor",
+      "status": "optional",
+      "location": "Camelback Resort (5-10 min)",
+      "estimated_cost": "Optional (~$45 tubing / ~$58-$69 lift; kids 5 & under ski free)",
+      "notes": "Split-day friendly (free general parking). Alternatives: Shawnee (SKIwee ages 4-6 ~$155-$199), Jack Frost/Big Boulder (Epic Pass), or Pocono Rocks indoor bouldering."
+    },
+    {
+      "id": "aquatopia_waterpark",
+      "day_label": "Day 5 (Mon)",
+      "date": "2027-12-20",
+      "time_slot": "All Day",
+      "title": "Aquatopia Indoor Waterpark at Camelback (Monday Discount)",
+      "category": "group",
+      "status": "confirmed",
+      "location": "Aquatopia at Camelback",
+      "estimated_cost": "$40/person ($560 total for 14 guests)",
+      "notes": "Monday timing saves up to $826 vs. weekend rates. Alternative: Monday Kalahari (saves ~$476 vs. weekend)."
+    },
+    {
+      "id": "checkout",
+      "day_label": "Day 6 (Tue)",
+      "date": "2027-12-21",
+      "time_slot": "10:00 AM",
+      "title": "Cabin Check-out & Departure",
+      "category": "lodging",
+      "status": "planned",
+      "location": "Poconos Cabin (House TBD)",
+      "estimated_cost": "$0",
+      "notes": "Tuesday morning departure."
+    }
+  ],
+  "automation_policy": {
+    "timezone": "America/New_York",
+    "payment_reminders": {
+      "auto_send": true,
+      "include_group_who_paid_ledger": true,
+      "days_before_due": [
+        14,
+        3,
+        0
+      ],
+      "days_overdue_followup": [
+        2,
+        7
+      ]
+    },
+    "activity_changes": {
+      "auto_send": false,
+      "create_gmail_draft": true,
+      "approver_email": "cmorehowardu@gmail.com"
+    }
+  }
+}

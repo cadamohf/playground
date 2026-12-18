@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "last_updated_utc": "2026-12-18T00:46:35Z",
+  "deposits": [
+    {
+      "deposit_id": "starter_dambroise",
+      "family_id": "dambroise",
+      "amount": 150.0,
+      "date": "2026-12-17",
+      "method": "Starter Pool",
+      "note": "Initial starter deposit per family",
+      "source_message_id": null,
+      "verified": true
+    },
+    {
+      "deposit_id": "starter_adamoh_faniyan",
+      "family_id": "adamoh_faniyan",
+      "amount": 150.0,
+      "date": "2026-12-17",
+      "method": "Starter Pool",
+      "note": "Initial starter deposit per family",
+      "source_message_id": null,
+      "verified": true
+    },
+    {
+      "deposit_id": "starter_gilbert_colon",
+      "family_id": "gilbert_colon",
+      "amount": 150.0,
+      "date": "2026-12-17",
+      "method": "Starter Pool",
+      "note": "Initial starter deposit per family",
+      "source_message_id": null,
+      "verified": true
+    }
+  ],
+  "sent_reminders": [],
+  "activity_change_proposals": [],
+  "processed_gmail_message_ids": [],
+  "google_drive": {
+    "folder_id": null,
+    "dashboard_file_id": null,
+    "ledger_sheet_id": "1ygHuFeIt-O0NNl81F4pz1nvRzEy_yOL171z7eEYg5Hg",
+    "ledger_sheet_url": "https://docs.google.com/spreadsheets/d/1ygHuFeIt-O0NNl81F4pz1nvRzEy_yOL171z7eEYg5Hg/edit"
+  },
+  "google_calendar": {
+    "event_ids": {
+      "q1_2027": "ng2i22jbjuqja8e9c59g089vr8",
+      "spring_booking_2027": "n00f5a635lckkmvs55i9o95n1c",
+      "q2_2027": "gijcvim5fo3leh45smqam2rhgg",
+      "q3_2027": "6c2lqflt5i4f33ouahmcnte314",
+      "q4_2027": "ibh7lteafo9u1894b2lj8du1cc",
+      "trip_2027": "48adijoshbcg5i3q10sdvs24tk"
+    }
+  }
+}

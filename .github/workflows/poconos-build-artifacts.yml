@@ -1,0 +1,49 @@
+name: Poconos 2027 — Build Ledger & Dashboard Artifacts
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "poconos_2027/data/**"
+  workflow_dispatch:
+    inputs:
+      check_date:
+        description: "Optional YYYY-MM-DD date to preview due reminders (leave blank for today)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  build-deterministic-outputs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install openpyxl
+        run: pip install --no-cache-dir openpyxl
+
+      - name: Generate 5-tab Excel ledger, HTML dashboard, and group reminder (0 LLM tokens)
+        working-directory: poconos_2027
+        run: |
+          python3 sync_all.py
+          if [ -n "${{ github.event.inputs.check_date }}" ]; then
+            python3 run_cli.py check-reminders --date "${{ github.event.inputs.check_date }}" --write-html-dir output/reminders
+          else
+            python3 run_cli.py check-reminders --write-html-dir output/reminders
+          fi
+
+      - name: Upload deterministic ledger & dashboard artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: poconos-2027-ledger-bundle
+          path: poconos_2027/output/
+          retention-days: 30
